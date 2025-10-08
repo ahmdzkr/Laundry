@@ -1,0 +1,843 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"mysqli_fe",
+				"mysqli_fetch_array\t(laporan.php)"
+			],
+			[
+				"id_",
+				"id_bahan\tabc"
+			],
+			[
+				"metode_pen",
+				"metode_pencucian\t(riwayat_pesanan.php)"
+			],
+			[
+				"posi",
+				"position-relative\tabc"
+			],
+			[
+				"tampilkan",
+				"tampilkan_processor\tabc"
+			],
+			[
+				"data",
+				"data_pesanan2.php"
+			],
+			[
+				"req",
+				"require\t(download.php)"
+			],
+			[
+				"id",
+				"id_customer\tabc"
+			],
+			[
+				"for",
+				"for\tfor …"
+			],
+			[
+				"upper",
+				"upper-roman\tlist-style-type"
+			],
+			[
+				"inp",
+				"inputTgl\tabc"
+			],
+			[
+				"in",
+				"input\tTag"
+			],
+			[
+				"berhail",
+				"berhasilLB\t(laporan.php)"
+			],
+			[
+				"mysqli_fet",
+				"mysqli_fetch_array\tabc"
+			],
+			[
+				"nama",
+				"nama_data_metode\t(pesanan.php)"
+			],
+			[
+				"total",
+				"totalTgl\tabc"
+			],
+			[
+				"tgl",
+				"tgl_estimasi\tabc"
+			],
+			[
+				"jq",
+				"jquery.mask.min.js"
+			],
+			[
+				"time",
+				"timeout\tabc"
+			],
+			[
+				"sessi",
+				"session_start\tabc"
+			],
+			[
+				"sele",
+				"selectProv\tabc"
+			],
+			[
+				"opti",
+				"optionKec\tabc"
+			],
+			[
+				"disp",
+				"display=\"block\t(index.php)"
+			],
+			[
+				"get",
+				"getElementById\t(index.php)"
+			],
+			[
+				"previe",
+				"preview.style.display\tabc"
+			],
+			[
+				"combo",
+				"combo3.php"
+			],
+			[
+				"tampil",
+				"tampilKota\tabc"
+			],
+			[
+				"form",
+				"form-entry.php"
+			],
+			[
+				"text",
+				"text-start\t(transaksi.php)"
+			],
+			[
+				"don",
+				"download.php"
+			],
+			[
+				"nam",
+				"nama_layanan\tabc"
+			],
+			[
+				"tb",
+				"tbl_layanan\tabc"
+			],
+			[
+				"pesa",
+				"pesanan.php\tabc"
+			],
+			[
+				"te",
+				"text-center\tabc"
+			],
+			[
+				"login",
+				"login/"
+			],
+			[
+				"table",
+				"table-primary\t(index.php)"
+			],
+			[
+				"table-",
+				"table-primary\t(riwayat_transaksi.php)"
+			],
+			[
+				"na",
+				"nama_rombel\tabc"
+			],
+			[
+				"kode",
+				"kode_rombel\tabc"
+			],
+			[
+				"edit",
+				"edit_pegawai.php\t(tampil_pegawai.php)"
+			],
+			[
+				"prs",
+				"proses_investasi.php"
+			],
+			[
+				"fo",
+				"form-control\tabc"
+			],
+			[
+				"daf",
+				"daftar/"
+			],
+			[
+				"lo",
+				"login/"
+			],
+			[
+				"s",
+				"style/"
+			],
+			[
+				"riwa",
+				"riwayatTransaksi\t(riwayat_transaksi.php)"
+			],
+			[
+				"berhas",
+				"berhasilbersihInv\t(riwayat_investasi.php)"
+			],
+			[
+				"berh",
+				"berhasilBuatInv\t(riwayat_investasi.php)"
+			],
+			[
+				"berhasil",
+				"berhasilEditInv\t(riwayat_investasi.php)"
+			],
+			[
+				"confirm",
+				"confirmButtonText\tabc"
+			],
+			[
+				"k",
+				"s&k.php"
+			],
+			[
+				"border",
+				"border-dark\t(riwayat_pesanan.php)"
+			],
+			[
+				"akun",
+				"akun_pegawai\tabc"
+			],
+			[
+				"min",
+				"bootstrap-icons.min.css"
+			],
+			[
+				"konek",
+				"koneksi.php"
+			],
+			[
+				"databs",
+				"data-bs-target\tabc"
+			],
+			[
+				"data-bs",
+				"data-bs-toggle\tabc"
+			],
+			[
+				"borde",
+				"border-dark\tabc"
+			],
+			[
+				"bor",
+				"border-dark\tabc"
+			],
+			[
+				"sess",
+				"session_start\t(proses_login.php)"
+			],
+			[
+				"col",
+				"colspan\tAttr"
+			],
+			[
+				"00",
+				"006DFF\tabc"
+			],
+			[
+				"sw",
+				"sweetalert2.min.css"
+			],
+			[
+				"fr",
+				"FR FRONTEND/"
+			],
+			[
+				"bgcol",
+				"background-color\tproperty"
+			],
+			[
+				"font-t",
+				"font-style\tproperty"
+			],
+			[
+				"ri",
+				"riwayat_pesanan.php\t(index.php)"
+			],
+			[
+				"p",
+				"placeholder\tAttr"
+			],
+			[
+				"log",
+				"logout.php"
+			],
+			[
+				"bcgr",
+				"background\tproperty"
+			],
+			[
+				"id_tra",
+				"id_transaksi_investasi\tabc"
+			],
+			[
+				"transaksi",
+				"transaksi_investasi\tabc"
+			],
+			[
+				"alig",
+				"align-content\tproperty"
+			],
+			[
+				"user",
+				"username\tabc"
+			],
+			[
+				"up",
+				"upload\tabc"
+			],
+			[
+				"uplo",
+				"upload_foto"
+			],
+			[
+				"cl",
+				"colspan\tAttr"
+			],
+			[
+				"la",
+				"landscape (2).jpg\tw:640 h:427"
+			],
+			[
+				"fot",
+				"font-size\tproperty"
+			],
+			[
+				"mar",
+				"marquee\t(latihan1.html)"
+			],
+			[
+				"w",
+				"width\tAttr"
+			],
+			[
+				"ba",
+				"background-color\tabc"
+			],
+			[
+				"meto",
+				"metodeBayar\tabc"
+			],
+			[
+				"header",
+				"header('location:../index.php\tabc"
+			],
+			[
+				"if",
+				"if\tif …"
+			],
+			[
+				"ec",
+				"echo\tabc"
+			],
+			[
+				"daft",
+				"daftar_biodata.php"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "customer/index.php",
+			"settings":
+			{
+				"buffer_size": 5004,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "kasir/index.php",
+			"settings":
+			{
+				"buffer_size": 5124,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"package",
+				"Package Control: Satisfy Dependencies"
+			],
+			[
+				"emmet",
+				"Preferences: Emmet Key Bindings"
+			],
+			[
+				"setting",
+				"Preferences: Settings"
+			],
+			[
+				"higlig",
+				"Highlight Build Errors: Hide build errors"
+			],
+			[
+				"package control sett",
+				"Preferences: Package Control Settings"
+			],
+			[
+				"add",
+				"Package Control: Add Channel"
+			],
+			[
+				"sublimte",
+				"SublimeLint: Show All Errors"
+			],
+			[
+				"sublimt",
+				"Preferences: SublimeLint Settings – Default"
+			],
+			[
+				"mysql",
+				"Snippet: php mysqli connection"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"pci",
+				"Snippet: COOKIE['…']"
+			],
+			[
+				"sublimel",
+				"SublimeLint: Next Error"
+			],
+			[
+				"brack",
+				"BracketHighlighter: Settings"
+			],
+			[
+				"break",
+				"Xdebug: Set Conditional Breakpoint"
+			],
+			[
+				"wrap",
+				"Word Wrap: Toggle"
+			],
+			[
+				"linter",
+				"SublimeLint: Show All Errors"
+			],
+			[
+				"sublimeLinter",
+				"SublimeLinter: Quick Action"
+			],
+			[
+				"pack",
+				"Package Control: Install Package"
+			],
+			[
+				"php",
+				"Set Syntax: PHP"
+			],
+			[
+				"plackga",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+	],
+	"file_history":
+	[
+		"/C/xampp/htdocs/zaka/laundry2/admin/index.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/index.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/pesanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/review/review.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/transaksi/transaksi.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/akun_pegawai/daftar.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/akun_pegawai/edit_pegawai.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/edit_bahan.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/lapor.php",
+		"/C/xampp/htdocs/zaka/laundry2/form/login/login.php",
+		"/C/xampp/htdocs/zaka/laundry2/form/daftar/daftar.php",
+		"/C/xampp/htdocs/zaka/laundry2/admin/layanan/edit_layanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/admin/layanan/input_layanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/index.php",
+		"/C/xampp/htdocs/zaka/laundry2/script/pesan.js",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/index.php",
+		"/C/xampp/htdocs/zaka/laundry2/header.html",
+		"/C/xampp/htdocs/zaka/laundry2/s&k.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/riwayat_pesanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/data_pesanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/admin/laporan_bahan/laporan.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/laporan_bahan/laporan.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/transaksi/riwayat_transaksi.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/riwayat_pesanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/transaksi/riwayat_transaksi.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/akun_pegawai/proses_daftar.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/index.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/proses_edit.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/laporan.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/hapus.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/proses_lapor.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/laporan_bahan/update_status.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/transaksi/struk.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/ulasan/ulasan.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/download.php",
+		"/C/xampp/htdocs/zaka/laundry2/form/daftar/proses_daftar.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/riwayat_transaksi/riwayat_transaksi.php",
+		"/C/Users/Andi Errio.LAPTOP-LM4TSO52/AppData/Roaming/Sublime Text 3/Packages/sublimelint/SublimeLint.sublime-settings",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/transaksi/downloadstruk.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/data_pesanan2.php",
+		"/C/Users/Andi Errio.LAPTOP-LM4TSO52/AppData/Roaming/Sublime Text 3/Packages/Highlight Build Errors/HighlightBuildErrors.sublime-settings",
+		"/C/Users/Andi Errio.LAPTOP-LM4TSO52/AppData/Roaming/Sublime Text 3/Packages/User/HighlightBuildErrors.sublime-settings",
+		"/C/xampp/htdocs/zaka/laundry2/customer/review/proses.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/status/terima.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/status/selesai.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/status/batal.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/status/hapus.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/proses.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/proses_pesanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/manager/akun_pegawai/tampil_pegawai.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/review/review2.php",
+		"/C/xampp/htdocs/zaka/laundry2/admin/laporan_bahan/update_status.php",
+		"/C/xampp/htdocs/zaka/laundry2/script/library/dompdf/vendor/dompdf/dompdf/src/Options.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/download2.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/laporan_bahan/update_status.php",
+		"/C/xampp/htdocs/zaka/laundry2/customer/transaksi/proses_transaksi.php",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/laporan_bahan/proses_lapor.php",
+		"/C/xampp/htdocs/zaka/laundry2/revisi.txt",
+		"/C/xampp/htdocs/zaka/laundry2/kasir/pesanan/riwayat_pesanan2.php",
+		"/C/xampp/htdocs/zaka/laundry2/script/library/dompdf/vendor/dompdf/dompdf/README.md",
+		"/C/xampp/htdocs/zaka/laundry2/style/img/profile.jpg",
+		"/C/xampp/htdocs/zaka/laundry2/logout.php",
+		"/C/xampp/htdocs/zaka/laundry2/form/login/proses_login.php",
+		"/C/xampp/htdocs/zaka/laundry2/style/logo/header.html",
+		"/C/xampp/htdocs/zaka/laundry2/customer/pesanan/old_pesanan.php",
+		"/C/xampp/htdocs/zaka/laundry2/style/style.css",
+		"/C/xampp/htdocs/zaka/laundry/admin/layanan/edit_layanan.php",
+		"/C/xampp/htdocs/zaka/laundry/customer/pesanan/pesanan.php",
+		"/C/xampp/htdocs/laundry/manager/index.php",
+		"/C/xampp/htdocs/laundry/manager/riwayat_transaksi/riwayat_transaksi.php",
+		"/C/xampp/htdocs/laundry/manager/laporan_bahan/laporan.php",
+		"/C/xampp/htdocs/laundry/revisi.txt",
+		"/C/xampp/htdocs/laundry/customer/pesanan/proses_pesanan.php",
+		"/C/xampp/htdocs/laundry/customer/pesanan/pesanan.php",
+		"/C/xampp/htdocs/laundry/kasir/index.php",
+		"/C/xampp/htdocs/laundry/customer/pesanan/riwayat_pesanan.php",
+		"/C/xampp/htdocs/laundry/script/cek_akses.php",
+		"/C/xampp/htdocs/laundry/admin/layanan/proses_input.php",
+		"/C/xampp/htdocs/laundry/admin/layanan/input_layanan.php",
+		"/C/xampp/htdocs/laundry/style/style.css",
+		"/C/xampp/htdocs/laundry/customer/transaksi/proses_transaksi.php",
+		"/C/xampp/htdocs/pwpb/semester 1/select/combo3.php",
+		"/C/xampp/htdocs/pwpb/semester 1/select/database.php",
+		"/C/xampp/htdocs/pwpb/semester 1/class/database.php",
+		"/C/xampp/htdocs/pwpb/semester 1/class/edit.php",
+		"/C/xampp/htdocs/pwpb/semester 1/class/tampil.php",
+		"/C/xampp/htdocs/pwpb/semester 1/class/input.php",
+		"/C/xampp/htdocs/pwpb/semester 1/class/proses_barang.php",
+		"/C/xampp/htdocs/pkk/rombel/proses_ubah.php",
+		"/C/xampp/htdocs/pkk/rombel/proses_hapus.php",
+		"/C/xampp/htdocs/pkk/rombel/proses_tambah.php",
+		"/C/xampp/htdocs/pkk/rombel/koneksi.php",
+		"/C/xampp/htdocs/pkk/rombel/crud/tambah.php",
+		"/C/xampp/htdocs/laundry/tes.php",
+		"/C/xampp/htdocs/flaundry/coba.php",
+		"/C/xampp/htdocs/pbo/kelas12/javascript/belajar_javascript_4.html",
+		"/C/xampp/htdocs/laundry/customer/pesanan/(n) riwayat_pesanan.php",
+		"/C/xampp/htdocs/laundry/customer/transaksi/(n) riwayat_transaksi.php",
+		"/C/xampp/htdocs/laundry/kasir/transaksi/(n) riwayat_transaksi.php",
+		"/C/xampp/htdocs/laundry/customer/transaksi/(n) proses_transaksi.php",
+		"/C/xampp/htdocs/laundry/kasir/pesanan/status/batal.php",
+		"/C/xampp/htdocs/laundry/admin/layanan/tampil_layanan.php",
+		"/C/xampp/htdocs/laundry/manager/akun_pegawai/daftar.php",
+		"/C/xampp/htdocs/laundry/admin/layanan/edit_layanan.php",
+		"/C/xampp/htdocs/laundry/admin/laporan_bahan/laporan.php",
+		"/C/xampp/htdocs/laundry/customer/transaksi/transaksi.php",
+		"/C/xampp/htdocs/laundry/customer/transaksi/download.php",
+		"/C/xampp/htdocs/laundry/admin/index.php",
+		"/C/xampp/htdocs/laundry/manager/akun_pegawai/edit_pegawai.php",
+		"/C/xampp/htdocs/laundry/customer/transaksi/riwayat_transaksi.php",
+		"/C/xampp/htdocs/laundry/manager/akun_pegawai/proses_edit.php",
+		"/C/xampp/htdocs/laundry/manager/akun_pegawai/tampil_pegawai.php",
+		"/C/xampp/htdocs/laundry/manager/profil.php",
+		"/C/xampp/htdocs/laundry/admin/investasi/investasi.php",
+		"/C/xampp/htdocs/laundry/admin/investasi/riwayat_investasi.php",
+		"/C/xampp/htdocs/laundry/kasir/pesanan/riwayat_pesanan.php",
+		"/C/xampp/htdocs/laundry/s&k.php",
+		"/C/xampp/htdocs/laundry/login/login.php",
+		"/C/xampp/htdocs/laundry/daftar/proses_daftar.php",
+		"/C/xampp/htdocs/laundry/index.php",
+		"/C/xampp/htdocs/laundry/customer/index.php",
+		"/C/xampp/htdocs/laundry/kasir/transaksi/riwayat_transaksi.php",
+		"/C/xampp/htdocs/laundry/koneksi.php",
+		"/C/xampp/htdocs/laundry/daftar/daftar.php",
+		"/C/xampp/htdocs/laundry/script/pesan.js",
+		"/C/xampp/htdocs/laundry/manager/akun_pegawai/proses_daftar.php",
+		"/C/xampp/htdocs/laundry/customer/pesanan/update_status.php",
+		"/C/xampp/htdocs/laundry/kasir/pesanan/status/terima.php"
+	],
+	"find":
+	{
+		"height": 28.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"data_",
+			"laporan",
+			"3",
+			"_GET",
+			"GET",
+			"Alamat",
+			"username",
+			"Username",
+			"username",
+			"center",
+			"nter>\n\t\t",
+			"h2",
+			"h1",
+			"$id_pesan",
+			"td",
+			"th",
+			"$status",
+			"status",
+			"GET",
+			"'$status'",
+			"&status=",
+			"/proses",
+			"</button>",
+			"/status",
+			"stts"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "customer/index.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 5004,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								8,
+								614
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 217.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "kasir/index.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 5124,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								4994,
+								4994
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1562.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 28.0
+	},
+	"input":
+	{
+		"height": 97.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.SublimeLinter":
+	{
+		"height": 0.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "proyek.sublime-project",
+	"replace":
+	{
+		"height": 52.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"kasir\\pesanan\\status\\batal.php"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"xdebug":
+		{
+			"hide_conflict": false
+		}
+	},
+	"show_minimap": false,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 282.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

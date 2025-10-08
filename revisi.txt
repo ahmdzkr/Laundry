@@ -1,0 +1,38 @@
+REVISI DARI PAK WAHYU :
+1. beri alasan kenapa hanya akun daftar doang di username dan password : ini masih tahap pengembangan, kalau aplikasi ini sudah benar-benar selesai dari revisi dan fitur-fiturnya sudah tidak ada penambahan lagi, barulah daftar akunnya diperbarui. Dengan tujuan untuk mempercepat proses pengembangan (v)
+2. styling dropdown (v)
+3. library tanggal dimatiin kalo lewat tanggal hari ini (v)
+4. fungsi berapa lama itu dimunculkan [tambah layanan pencucian berarti] -- MEDIUM/HARD
+5. ulasan diberikan ketika barang sudah diterima, bukan saat transaksi (v)
+6. buat struk berupa PDF, sturk pemesanan/taro barang & pembayaran dari customer -- HARD (v)
+7. ketika mau ngedit, username tidak harus di edit (v)
+8. tidak perlu investasi (v)
+9. data barang [manager] -- EZ. ada di ppt yang hasil zaka
+10. data layanan yang sudah ada tidak bisa diisi kembali (v)
+
+sebenernya ada 9, cmn gw gtw kenapa bisa 10 nyatetnya
+
+kalo udah selesai revisinya, bisa ditambahin fiturnya
+===========================================================================================
+DATABASE TENTANG PENAMBAHAN TABLE DATA BAHAN LAUNDRY : 9:14 19/09/2023
+(v) tbl_data_bahan : id_bahan INT A.I, nama_bahan VARCHAR, stok INT, status ENUM('tersedia','habis')
+
+TO DO TENTANG BEBERAPA TABLE & COLUMN NYA : 7:51 20/09/2023
+(v) tbl_transaksi : hapus column review, sama yang ada di proses transaksi ada isi yang kosong harus di hapus, ubah tipe data dari column metode_pembayaran menjadi varchar
+(v) tbl_investasi : hapus table
+(v) tbl_laporan_bahan : hapus tabel ini diganti sama tbl_data_bahan
+(v) tbl_layanan : tambahin beberapa isi enum di column jenis_layanan ('pencucian'), tambahin 1 column 'durasi'/'estimasi' INT (pilih salah satu, bebas yang mana aja. Ini tujuannya untuk mengetahui berapa lama layanan itu dicuci, MISAL : jas, lama cucinya 2 hari)
+tbl_pesan : ubah tipe data metode_pengambilan menjadi varchar
+
+===========================
+buat hak akses, taro di index.php tiap halaman
+if(kasir() || admin() || manager()) {
+  header('location:../'.$level.'/?pesan=noaccess');
+}
+
+=========================================================================================================================
+TUGAS : NGAPUS RIWAYAT TRANSAKSI (KASIR) DI MANAGER, BIKIN RIWAYAT TRANSAKSI (KASIR) DI ADMIN, BIKIN SISTEM BUAT NGEHAPUS RIWAYAT TRANSAKSI (KASIR) DI ADMIN, DAN ILANGIN SISTEM BUAT NGEHAPUS RIWAYAT TRANSAKSI YANG ADA DI KASIR
+
+LANGKAH - LANGKAH : (v)
+1. PINDAHIN FOLDER 'riwayat_transaksi' YANG ADA DI MANAGER KE FOLDER ADMIN
+2. PINDAHIN SISTEM HAPUS RIWAYAT KE ADMIN, SISTEMNYA UDH ADA DI FOLDER TRANSAKSI & STATUS KASIR. TINGGAL OTAK ATIK AJA DAH SENDIRI
